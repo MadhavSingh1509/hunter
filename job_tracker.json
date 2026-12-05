@@ -92,7 +92,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (2026/2027 batch in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-23T23:37:11.522451",
-    "last_seen_at": "2026-12-04T13:15:41.278729",
+    "last_seen_at": "2026-12-05T06:42:49.608339",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -124,7 +124,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.441143",
-    "last_seen_at": "2026-12-04T13:15:41.279825",
+    "last_seen_at": "2026-12-05T06:42:49.610557",
     "posted_on": "23 Oct 2026"
   },
   {
@@ -156,8 +156,40 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.440448",
-    "last_seen_at": "2026-12-04T13:15:41.280812",
+    "last_seen_at": "2026-12-05T06:42:49.609624",
     "posted_on": "23 Nov 2026"
+  },
+  {
+    "job_key": "d129be3997b3ab26abdc60c7",
+    "company_id": "oracle",
+    "company_name": "Oracle",
+    "ats_job_id": "352828",
+    "title": "Application Solution Developer 1",
+    "normalized_title": "Application Solution Developer 1",
+    "canonical_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352828",
+    "location": "BENGALURU, KARNATAKA, India",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-05T06:42:49.616099",
+    "last_seen_at": "2026-12-05T06:42:49.616099",
+    "posted_on": "04 Dec 2026"
   },
   {
     "job_key": "cfc42fd6a07442c0414e2eed",
@@ -188,7 +220,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.880745",
-    "last_seen_at": "2026-12-04T13:15:41.297368",
+    "last_seen_at": "2026-12-05T06:42:49.624085",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -220,7 +252,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Campus hiring in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T20:12:49.226897",
-    "last_seen_at": "2026-12-04T13:15:41.296232",
+    "last_seen_at": "2026-12-05T06:42:49.623140",
     "posted_on": "30 Sep 2026"
   },
   {
@@ -252,7 +284,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.885968",
-    "last_seen_at": "2026-12-04T13:15:41.300365",
+    "last_seen_at": "2026-12-05T06:42:49.626990",
     "posted_on": "26 Nov 2026"
   },
   {
