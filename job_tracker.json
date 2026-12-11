@@ -64,6 +64,38 @@
     "posted_on": "19 Nov 2026"
   },
   {
+    "job_key": "a483389f8f65314dc43879bc",
+    "company_id": "microsoft",
+    "company_name": "Microsoft",
+    "ats_job_id": "1970393556978214",
+    "title": "Software Engineer",
+    "normalized_title": "Software Engineer",
+    "canonical_url": "https://apply.careers.microsoft.com/careers/job/1970393556978214",
+    "location": "India, Telangana, Hyderabad",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (Early career in JD)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-11T05:33:34.245735",
+    "last_seen_at": "2026-12-11T05:33:34.245735",
+    "posted_on": "10 Dec 2026"
+  },
+  {
     "job_key": "54cd1b8ce91d075220cf7c1e",
     "company_id": "microsoft",
     "company_name": "Microsoft",
@@ -92,7 +124,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (2026/2027 batch in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-23T23:37:11.522451",
-    "last_seen_at": "2026-12-10T02:39:34.715919",
+    "last_seen_at": "2026-12-11T05:33:34.246897",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -124,7 +156,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.441143",
-    "last_seen_at": "2026-12-10T02:39:34.717960",
+    "last_seen_at": "2026-12-11T05:33:34.247964",
     "posted_on": "23 Oct 2026"
   },
   {
@@ -156,7 +188,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.440448",
-    "last_seen_at": "2026-12-10T02:39:34.717015",
+    "last_seen_at": "2026-12-11T05:33:34.249120",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -220,7 +252,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-07T06:57:35.722430",
-    "last_seen_at": "2026-12-10T02:39:34.732562",
+    "last_seen_at": "2026-12-11T05:33:34.263122",
     "posted_on": "07 Dec 2026"
   },
   {
@@ -252,7 +284,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.880745",
-    "last_seen_at": "2026-12-10T02:39:34.731602",
+    "last_seen_at": "2026-12-11T05:33:34.262087",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -284,7 +316,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Campus hiring in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T20:12:49.226897",
-    "last_seen_at": "2026-12-10T02:39:34.730581",
+    "last_seen_at": "2026-12-11T05:33:34.261009",
     "posted_on": "30 Sep 2026"
   },
   {
@@ -316,7 +348,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.885968",
-    "last_seen_at": "2026-12-10T02:39:34.735292",
+    "last_seen_at": "2026-12-11T05:33:34.266051",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -412,7 +444,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New Grad in title; New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-19T06:41:18.299164",
-    "last_seen_at": "2026-12-10T02:39:34.888131",
+    "last_seen_at": "2026-12-11T05:33:34.274501",
     "posted_on": "28 Oct 2026"
   },
   {
