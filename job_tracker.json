@@ -64,6 +64,38 @@
     "posted_on": "19 Nov 2026"
   },
   {
+    "job_key": "54a384c7d47bedf66f5d6741",
+    "company_id": "fiserv",
+    "company_name": "Fiserv",
+    "ats_job_id": "R-10406908",
+    "title": "Technology Analyst Trainee (Apprentice)",
+    "normalized_title": "Technology Analyst Trainee (Apprentice)",
+    "canonical_url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Noida-India/Technology-Analyst-Trainee--Apprentice-_R-10406908",
+    "location": "Noida, India Noida, India",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Recent graduate in JD; Early career in JD)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-13T04:05:46.643399",
+    "last_seen_at": "2026-12-13T04:05:46.643399",
+    "posted_on": "12 Dec 2026"
+  },
+  {
     "job_key": "a483389f8f65314dc43879bc",
     "company_id": "microsoft",
     "company_name": "Microsoft",
@@ -92,7 +124,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Early career in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-11T05:33:34.245735",
-    "last_seen_at": "2026-12-12T05:27:52.533700",
+    "last_seen_at": "2026-12-13T04:05:46.661070",
     "posted_on": "10 Dec 2026"
   },
   {
@@ -124,7 +156,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (2026/2027 batch in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-23T23:37:11.522451",
-    "last_seen_at": "2026-12-12T05:27:52.532447",
+    "last_seen_at": "2026-12-13T04:05:46.662166",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -156,7 +188,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.441143",
-    "last_seen_at": "2026-12-12T05:27:52.534807",
+    "last_seen_at": "2026-12-13T04:05:46.664446",
     "posted_on": "23 Oct 2026"
   },
   {
@@ -188,7 +220,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.440448",
-    "last_seen_at": "2026-12-12T05:27:52.536052",
+    "last_seen_at": "2026-12-13T04:05:46.663271",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -284,7 +316,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.880745",
-    "last_seen_at": "2026-12-12T05:27:52.551337",
+    "last_seen_at": "2026-12-13T04:05:46.679400",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -316,7 +348,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Campus hiring in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T20:12:49.226897",
-    "last_seen_at": "2026-12-12T05:27:52.550246",
+    "last_seen_at": "2026-12-13T04:05:46.678247",
     "posted_on": "30 Sep 2026"
   },
   {
@@ -348,7 +380,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.885968",
-    "last_seen_at": "2026-12-12T05:27:52.556462",
+    "last_seen_at": "2026-12-13T04:05:46.682472",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -444,7 +476,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New Grad in title; New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-19T06:41:18.299164",
-    "last_seen_at": "2026-12-12T05:27:52.564284",
+    "last_seen_at": "2026-12-13T04:05:46.690806",
     "posted_on": "28 Oct 2026"
   },
   {
