@@ -1,5 +1,37 @@
 [
   {
+    "job_key": "b54c6cb30a49b0518849cbd8",
+    "company_id": "cisco",
+    "company_name": "Cisco",
+    "ats_job_id": "2031618",
+    "title": "Software Engineer",
+    "normalized_title": "Software Engineer",
+    "canonical_url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Bangalore-India/Software-Engineer_2031618-2",
+    "location": "Bangalore, India Bangalore, India",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (0 years experience in JD)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-16T20:57:12.542206",
+    "last_seen_at": "2026-12-16T20:57:12.542206",
+    "posted_on": "10 Dec 2026"
+  },
+  {
     "job_key": "adef9055f79a598cf7b9f1d0",
     "company_id": "cisco",
     "company_name": "Cisco",
@@ -156,7 +188,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Early career in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-11T05:33:34.245735",
-    "last_seen_at": "2026-12-16T05:45:53.343817",
+    "last_seen_at": "2026-12-16T20:57:12.566072",
     "posted_on": "10 Dec 2026"
   },
   {
@@ -188,7 +220,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (2026/2027 batch in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-23T23:37:11.522451",
-    "last_seen_at": "2026-12-16T05:45:53.343124",
+    "last_seen_at": "2026-12-16T20:57:12.567048",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -252,7 +284,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.440448",
-    "last_seen_at": "2026-12-16T05:45:53.344510",
+    "last_seen_at": "2026-12-16T20:57:12.567999",
     "posted_on": "14 Dec 2026"
   },
   {
@@ -284,8 +316,8 @@
     "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-05T06:42:49.616099",
-    "last_seen_at": "2026-12-07T06:57:35.714152",
-    "posted_on": "04 Dec 2026"
+    "last_seen_at": "2026-12-16T20:57:12.573212",
+    "posted_on": "16 Dec 2026"
   },
   {
     "job_key": "47989545d447c67661a90276",
@@ -316,7 +348,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-07T06:57:35.722430",
-    "last_seen_at": "2026-12-15T09:46:01.487070",
+    "last_seen_at": "2026-12-16T20:57:12.581282",
     "posted_on": "07 Dec 2026"
   },
   {
@@ -348,7 +380,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.880745",
-    "last_seen_at": "2026-12-16T05:45:53.352125",
+    "last_seen_at": "2026-12-16T20:57:12.582263",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -380,7 +412,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Campus hiring in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T20:12:49.226897",
-    "last_seen_at": "2026-12-16T05:45:53.351420",
+    "last_seen_at": "2026-12-16T20:57:12.580309",
     "posted_on": "30 Sep 2026"
   },
   {
@@ -412,7 +444,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; Currently pursuing Bachelor's in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.885968",
-    "last_seen_at": "2026-12-16T05:45:53.354074",
+    "last_seen_at": "2026-12-16T20:57:12.584862",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -480,6 +512,38 @@
     "posted_on": "06 Sep 2026"
   },
   {
+    "job_key": "3442745a1b55ce1627789ffa",
+    "company_id": "salesforce",
+    "company_name": "Salesforce",
+    "ats_job_id": "JR337715",
+    "title": "Summer 2027 Intern - Software Engineer",
+    "normalized_title": "Summer 2027 Intern - Software Engineer",
+    "canonical_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715",
+    "location": "2 Locations India - Bangalore India - Hyderabad",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (Internship role in title; 2026/2027 batch in title; New grad in JD)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-16T20:57:12.586725",
+    "last_seen_at": "2026-12-16T20:57:12.586725",
+    "posted_on": "16 Dec 2026"
+  },
+  {
     "job_key": "4cfffff61f6012e618977942",
     "company_id": "salesforce",
     "company_name": "Salesforce",
@@ -540,7 +604,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New Grad in title; New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-19T06:41:18.299164",
-    "last_seen_at": "2026-12-16T05:45:53.359119",
+    "last_seen_at": "2026-12-16T20:57:12.592897",
     "posted_on": "28 Oct 2026"
   },
   {
