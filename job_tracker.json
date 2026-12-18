@@ -188,7 +188,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Early career in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-11T05:33:34.245735",
-    "last_seen_at": "2026-12-17T17:52:24.095300",
+    "last_seen_at": "2026-12-18T04:33:32.728174",
     "posted_on": "10 Dec 2026"
   },
   {
@@ -220,7 +220,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (2026/2027 batch in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-23T23:37:11.522451",
-    "last_seen_at": "2026-12-17T17:52:24.096679",
+    "last_seen_at": "2026-12-18T04:33:32.729555",
     "posted_on": "23 Nov 2026"
   },
   {
@@ -284,7 +284,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T16:27:16.440448",
-    "last_seen_at": "2026-12-17T17:52:24.098078",
+    "last_seen_at": "2026-12-18T04:33:32.730824",
     "posted_on": "14 Dec 2026"
   },
   {
@@ -316,8 +316,40 @@
     "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-05T06:42:49.616099",
-    "last_seen_at": "2026-12-17T17:52:24.105025",
+    "last_seen_at": "2026-12-18T04:33:32.737100",
     "posted_on": "16 Dec 2026"
+  },
+  {
+    "job_key": "bb9438d891df4b41b1936494",
+    "company_id": "paypal",
+    "company_name": "PayPal",
+    "ats_job_id": "R0139639",
+    "title": "Data Science Intern",
+    "normalized_title": "Data Science Intern",
+    "canonical_url": "https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/Chennai-Tamil-Nadu-India/Data-Science-Intern_R0139639",
+    "location": "Chennai, Tamil Nadu, India Chennai, Tamil Nadu, India",
+    "is_india_eligible": 1,
+    "employment_type": "Full-time",
+    "compensation_text": "Not disclosed",
+    "compensation_status": "UNDISCLOSED",
+    "base_salary": "",
+    "variable_comp": "",
+    "joining_bonus": "",
+    "stock_equity": "",
+    "total_ctc": "",
+    "role_relevance": "MATCH",
+    "degree_eligibility": "ELIGIBLE",
+    "graduation_eligibility": "ELIGIBLE",
+    "experience_eligibility": "ELIGIBLE",
+    "application_status": "OPEN",
+    "classification": "VERIFIED MATCH",
+    "match_score": 0.0,
+    "score_reasons_json": "{}",
+    "eligibility_notes": "Confirmed fresher-eligible (Internship role in title)",
+    "notification_status": "NOTIFIED",
+    "first_discovered_at": "2026-12-18T04:33:32.740204",
+    "last_seen_at": "2026-12-18T04:33:32.740204",
+    "posted_on": "15 Dec 2026"
   },
   {
     "job_key": "47989545d447c67661a90276",
@@ -348,7 +380,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (0-2 years experience in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-12-07T06:57:35.722430",
-    "last_seen_at": "2026-12-17T17:52:24.114496",
+    "last_seen_at": "2026-12-18T04:33:32.748865",
     "posted_on": "07 Dec 2026"
   },
   {
@@ -380,7 +412,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-26T21:09:26.880745",
-    "last_seen_at": "2026-12-17T17:52:24.117819",
+    "last_seen_at": "2026-12-18T04:33:32.749959",
     "posted_on": "26 Nov 2026"
   },
   {
@@ -412,7 +444,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (Campus hiring in title)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-18T20:12:49.226897",
-    "last_seen_at": "2026-12-17T17:52:24.113159",
+    "last_seen_at": "2026-12-18T04:33:32.747709",
     "posted_on": "30 Sep 2026"
   },
   {
@@ -604,7 +636,7 @@
     "eligibility_notes": "Confirmed fresher-eligible (New Grad in title; New grad in JD)",
     "notification_status": "NOTIFIED",
     "first_discovered_at": "2026-11-19T06:41:18.299164",
-    "last_seen_at": "2026-12-17T17:52:24.128492",
+    "last_seen_at": "2026-12-18T04:33:32.758949",
     "posted_on": "28 Oct 2026"
   },
   {
